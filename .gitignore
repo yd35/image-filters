@@ -1,0 +1,51 @@
+# Whitelist-style public repository ignore file.
+# Everything is ignored unless explicitly allowed below.
+
+*
+
+# Public repo metadata
+!.gitignore
+!README.md
+
+# Public MATLAB scripts
+!CreateTestImage.m
+!SimpleCrystalliseTest.m
+!testscriptforcolourdiff.m
+
+# Public filter functions
+!MATLAB_Project_Files/
+!MATLAB_Project_Files/Blur.m
+!MATLAB_Project_Files/ColourDifference.m
+!MATLAB_Project_Files/Crystallise.m
+!MATLAB_Project_Files/FindClosest.m
+!MATLAB_Project_Files/Greyscale.m
+!MATLAB_Project_Files/Invert.m
+!MATLAB_Project_Files/Sketch.m
+!MATLAB_Project_Files/TwoTone.m
+
+# Keep generated/private/course-provided assets out of Git.
+RSS.webp
+sirwilliam.png
+Display Board ArtSci.png
+MATLAB_Project_Files/juggle.png
+MATLAB_Project_Files/peter_juggling.mp4
+filtered_video_*.mp4
+project_examples.mat
+
+# MATLAB autosave / generated files
+*.asv
+*.m~
+*.autosave
+*.bak
+*.tmp
+slprj/
+*.slxc
+codegen/
+*.mex*
+*.mlappinstall
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
