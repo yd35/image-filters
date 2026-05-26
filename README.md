@@ -1,18 +1,24 @@
-# MATLAB Image Filters
+# Image Filters
 
-MATLAB implementations of image filter functions developed as an academic project. The repository focuses on individual image-processing functions for greyscale conversion, colour inversion, blur, sketch effects, two-tone mapping, colour-difference measurement, and crystallise/mosaic rendering.
+Image Filters is an academic project containing a set of image-processing functions written in MATLAB. The project includes filters for greyscale conversion, colour inversion, blur, sketch effects, two-tone mapping, colour-difference measurement, and crystallise/mosaic rendering.
 
-Demo media and generated videos are omitted from the public repository for licensing and privacy reasons.
+The public version focuses on the reusable filter functions. Demo media and generated videos are omitted for licensing and privacy reasons.
 
 ## Features
 
-- `Greyscale` converts RGB images to greyscale using weighted colour channels.
-- `Invert` returns the complementary colour value for each pixel.
-- `Blur` applies a neighbourhood mean blur with configurable odd-number intensity.
-- `Sketch` combines greyscale, inversion, and blur to create a sketch-like effect.
-- `TwoTone` maps an image to two target colours using colour-distance weighting.
-- `ColourDifference` calculates Euclidean RGB distance between matching pixels.
-- `Crystallise` creates a mosaic effect by mapping pixels to the nearest crystal point.
+- Converts RGB images to greyscale using weighted colour channels
+- Inverts pixel colours to produce complementary colour values
+- Applies a configurable neighbourhood mean blur
+- Creates sketch-style effects using greyscale, inversion, and blur
+- Maps images to two target colours using colour-distance weighting
+- Calculates Euclidean RGB distance between matching pixels
+- Creates a crystallise/mosaic effect by mapping pixels to nearby crystal points
+
+## Tech Stack
+
+- MATLAB
+- Image processing functions
+- Matrix and array operations
 
 ## Files
 
@@ -55,8 +61,10 @@ sketch = Sketch(small_image, 3);
 
 ## MATLAB Notes
 
-The core functions use standard MATLAB array operations. Example scripts that read or display images use `imread` and `imshow`; depending on your MATLAB installation, image display helpers may require Image Processing Toolbox support.
+The core filter functions use standard MATLAB array operations. Example scripts that read or display images use `imread` and `imshow`, so image display support may depend on your MATLAB installation and available toolboxes.
 
 ## License
 
-No open-source license is currently provided because this project is based on academic project work. Please do not reuse or redistribute the code without permission from the author.
+No open-source license is currently provided for this repository.
+
+This project is shared publicly for portfolio and educational viewing purposes only. It is based on academic project work, so please do not copy, redistribute, or reuse the code without permission.
